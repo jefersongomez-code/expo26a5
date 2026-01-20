@@ -13,3 +13,7 @@ por medio de
 la consola de 
 
 gitbash
+
+estando 
+
+en gitbash
